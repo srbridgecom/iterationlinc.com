@@ -734,41 +734,41 @@
                     </div>
 
                     <!-- Form -->
-                    <form id="contact-form" novalidate class="space-y-5">
+                    <form action="contact.php" novalidate class="space-y-5" method="post">
                         <input type="hidden" id="inquiry-type-input" value="Hire Talent / Client Inquiry">
 
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div class="form-group grid grid-cols-1 sm:grid-cols-2 gap-5">
                             <div>
                                 <label for="fullName" class="block text-sm font-semibold text-navy-900 mb-1.5">Full Name <span class="text-red-500">*</span></label>
-                                <input type="text" id="fullName" name="fullName" required placeholder="e.g. Jordan Vance" class="w-full px-4 py-3 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue-500 focus:border-brandBlue-500 transition-all">
-                                <p class="field-error hidden text-xs text-red-600 mt-1">Please enter your full name.</p>
+                                <input type="text" id="fullName" name="cf_fullName" required placeholder="e.g. Melissa Vance" class="w-full px-4 py-3 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue-500 focus:border-brandBlue-500 transition-all">
+                             <!--      <p class="field-error hidden text-xs text-red-600 mt-1">Please enter your full name.</p> -->
                             </div>
                             <div>
                                 <label for="company" class="block text-sm font-semibold text-navy-900 mb-1.5">Company / Organization <span class="text-red-500">*</span></label>
-                                <input type="text" id="company" name="company" required placeholder="e.g. Fortune 500 Enterprise" class="w-full px-4 py-3 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue-500 focus:border-brandBlue-500 transition-all">
-                                <p class="field-error hidden text-xs text-red-600 mt-1">Please enter your company name.</p>
+                                <input type="text" id="company" name="cf_company" required placeholder="e.g. Fortune 500 Enterprise" class="w-full px-4 py-3 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue-500 focus:border-brandBlue-500 transition-all">
+                               <!--       <p class="field-error hidden text-xs text-red-600 mt-1">Please enter your company name.</p> -->
                             </div>
                         </div>
 
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div class="form-group grid grid-cols-1 sm:grid-cols-2 gap-5">
                             <div>
                                 <label for="email" class="block text-sm font-semibold text-navy-900 mb-1.5">Work Email <span class="text-red-500">*</span></label>
-                                <input type="email" id="email" name="email" required placeholder="name@company.com" class="w-full px-4 py-3 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue-500 focus:border-brandBlue-500 transition-all">
-                                <p class="field-error hidden text-xs text-red-600 mt-1">Please enter a valid work email address.</p>
+                                <input type="email" id="email" name="cf_email" required placeholder="name@company.com" class="w-full px-4 py-3 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue-500 focus:border-brandBlue-500 transition-all">
+                                <!--       <p class="field-error hidden text-xs text-red-600 mt-1">Please enter a valid work email address.</p> -->
                             </div>
                             <div>
                                 <label for="phone" class="block text-sm font-semibold text-navy-900 mb-1.5">Phone Number <span class="text-slate-400 font-normal">(Optional)</span></label>
-                                <input type="tel" id="phone" name="phone" placeholder="+1 (212) 555-0199" class="w-full px-4 py-3 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue-500 focus:border-brandBlue-500 transition-all">
+                                <input type="tel" id="phone" name="cf_phone" placeholder="+1 (212) 555-0199" class="w-full px-4 py-3 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue-500 focus:border-brandBlue-500 transition-all">
                             </div>
                         </div>
 
-                        <div>
+                        <div class="form-group">
                             <label for="message" class="block text-sm font-semibold text-navy-900 mb-1.5">Project Scope or Inquiry Details <span class="text-red-500">*</span></label>
-                            <textarea id="message" name="message" rows="4" required placeholder="Describe your staffing requirements, target timelines, VMS/MSP platform (e.g., SAP Ariba), or holdings inquiry..." class="w-full px-4 py-3 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue-500 focus:border-brandBlue-500 transition-all resize-none"></textarea>
-                            <p class="field-error hidden text-xs text-red-600 mt-1">Please provide brief details about your inquiry.</p>
+                            <textarea id="message" name="cf_message" rows="4" required placeholder="Describe your staffing requirements, target timelines, VMS/MSP platform (e.g., SAP Ariba), or holdings inquiry..." class="w-full px-4 py-3 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue-500 focus:border-brandBlue-500 transition-all resize-none"></textarea>
+                            <!--      <p class="field-error hidden text-xs text-red-600 mt-1">Please provide brief details about your inquiry.</p> -->
                         </div>
 
-                        <button type="submit" id="submit-btn" class="w-full inline-flex items-center justify-center px-6 py-4 rounded-xl bg-brandBlue-600 hover:bg-brandBlue-700 text-white font-semibold text-base shadow-glow transition-all duration-200 cursor-pointer">
+                        <button type="submit" id="submit-btn" class="btn btn-default w-full inline-flex items-center justify-center px-6 py-4 rounded-xl bg-brandBlue-600 hover:bg-brandBlue-700 text-white font-semibold text-base shadow-glow transition-all duration-200 cursor-pointer">
                             <span id="submit-text">Submit Executive Inquiry</span>
                             <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
@@ -807,6 +807,10 @@
                     <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-white/5 border border-white/10 text-xs text-slate-300">
                         <span class="w-1.5 h-1.5 rounded-full bg-gold-500"></span>
                         New York City Headquarters
+                    </div>
+ 					<div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-white/5 border border-white/10 text-xs text-slate-300">
+                        <span class="w-1.5 h-1.5 rounded-full bg-gold-500"></span>
+                        Viva Las Vegas Hub
                     </div>
                 </div>
 
